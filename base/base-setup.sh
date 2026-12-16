@@ -315,4 +315,12 @@ nohup bash -c "sleep 1 && sudo nmcli connection up '$CON_NAME'" >/dev/null 2>&1 
 
 cd ~
 rm .zsh
-/home/zooxmusic/Development/os/zsh-scripts/publish.sh
+exec zsh
+
+# ==============================================================================
+# 11. Network Speed Test (Why you may ask? I like it, that's why)
+# ==============================================================================
+# Install apt-get
+curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash
+# Now you may use apt-get
+sudo apt-get install speedtest
